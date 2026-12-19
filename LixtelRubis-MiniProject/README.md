@@ -33,6 +33,24 @@ TanStack Query manages the server data. Queries use keys such as `['todos']`, `[
 
 ![About page describing TaskBoard and its data source](screenshots/about.png)
 
+## Mobile screenshots (390 × 844)
+
+### Tasks
+
+![Task list displayed at mobile width with compact navigation](screenshots/tasks-mobile.png)
+
+### Task details
+
+![Task detail page displayed at mobile width](screenshots/task-details-mobile.png)
+
+### Stats
+
+![Task statistics displayed at mobile width](screenshots/stats-mobile.png)
+
+### About
+
+![About page displayed at mobile width](screenshots/about-mobile.png)
+
 ## Setup
 
 ```bash
